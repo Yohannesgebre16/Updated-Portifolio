@@ -309,7 +309,7 @@ export default function Hero() {
                 whileHover={{ scale: 1.05 }}
                 className="absolute -bottom-3 -left-3 px-4 py-2.5 rounded-xl glass border border-border shadow-lg text-sm font-semibold"
               >
-                <span className="text-cyan">2</span>{" "}
+                <span className="text-cyan">1+</span>{" "}
                 <span className="text-foreground">Years Exp.</span>
               </motion.div>
 
